@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6f5fa;
+    color: #1e1b2e;
+    line-height: 1.75;
+    padding: 28px 16px;
+}
+
+.layout-box {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+.head-card {
+    background-color: #4c1d95;
+    color: #ffffff;
+    padding: 32px 22px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.pill {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ede9fe;
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.head-card h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.owner-name {
+    color: #ddd6fe;
+    font-size: 1rem;
+    margin-bottom: 18px;
+}
+
+button {
+    background-color: #eab308;
+    color: #1e1b2e;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ca8a04;
+}
+
+#kareemMsg {
+    margin-top: 14px;
+    font-size: 1.08rem;
+    font-weight: bold;
+    color: #fef08a;
+}
+
+.topic-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-bottom: 4px solid #4c1d95;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.topic-card h2 {
+    color: #4c1d95;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.topic-card p {
+    font-size: 1.05rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 14px;
+}
+
+.end-note {
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-top: 24px;
+}
